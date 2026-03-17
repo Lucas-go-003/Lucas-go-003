@@ -1,9 +1,8 @@
-# Hello, I'm Apollo Glover.
+# Hello, I'm Lucas George.
 
 # 💫About Me :
 🔭 I’m a reputable Freelancer.\
  💬 Ask me about any tech-related web development.\
- 📫 How to reach me: Email - apolloglover@outlook.com\
  😄 Pronouns: He/His\
 
 # 💻 Tech Stack:
